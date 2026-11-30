@@ -465,10 +465,6 @@
       text-align: right;
       padding-top: 3px;
     }
-    .pub-year.highlight {
-      color: var(--pink-deep);
-      font-weight: 500;
-    }
     .pub-title {
       font-family: var(--body);
       font-size: 15px;

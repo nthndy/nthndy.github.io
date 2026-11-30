@@ -501,6 +501,7 @@
       border-bottom: 1px solid var(--green-light);
       padding-bottom: 1px;
     }
+    .pub-link + .pub-link { margin-left: 14px; }
     .pub-link:hover { color: var(--pink-deep); border-color: var(--pink-light); }
     .preprint-badge {
       display: inline-block;

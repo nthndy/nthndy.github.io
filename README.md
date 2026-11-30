@@ -24,4 +24,4 @@ a live preprint manuscript on *M. tuberculosis* infection heterogeneity in iPSC-
 
 ---
 
-*Nathan J. Day — Biophysicist · London*
+*Nathan J. Day — Biophysicist · Cambridge*
